@@ -796,31 +796,6 @@
     } ]
   }, {
     "contextName" : "Developpement",
-    "repoId" : "_LOII8KxTEfGpjonidsgSow",
-    "parameterList" : [ {
-      "id" : "_qjCM421dEfChkvInqLRHZA",
-      "name" : "Wapro_BDD"
-    }, {
-      "id" : "_qjCM4G1dEfChkvInqLRHZA",
-      "name" : "Wapro_Host"
-    }, {
-      "id" : "_hq9SwG16EfChkvInqLRHZA",
-      "name" : "Wapro_JDBC"
-    }, {
-      "id" : "_YVVuYOKCEfCBWawNnQ4E_w",
-      "name" : "Wapro_Password"
-    }, {
-      "id" : "_hq9SwW16EfChkvInqLRHZA",
-      "name" : "Wapro_Port"
-    }, {
-      "id" : "_qjCM4m1dEfChkvInqLRHZA",
-      "name" : "Wapro_Schema"
-    }, {
-      "id" : "_qjCM4W1dEfChkvInqLRHZA",
-      "name" : "Wapro_User"
-    } ]
-  }, {
-    "contextName" : "Developpement",
     "repoId" : "_hPgZkLiTEe-W-dL5fDhv3g",
     "parameterList" : [ {
       "id" : "_hPucBriTEe-W-dL5fDhv3g",
@@ -1634,31 +1609,6 @@
     }, {
       "id" : "_qjCM4W1dEfChkvInqLRHZA",
       "name" : "Buitex_User"
-    } ]
-  }, {
-    "contextName" : "Test",
-    "repoId" : "_LOII8KxTEfGpjonidsgSow",
-    "parameterList" : [ {
-      "id" : "_qjCM421dEfChkvInqLRHZA",
-      "name" : "Wapro_BDD"
-    }, {
-      "id" : "_qjCM4G1dEfChkvInqLRHZA",
-      "name" : "Wapro_Host"
-    }, {
-      "id" : "_hq9SwG16EfChkvInqLRHZA",
-      "name" : "Wapro_JDBC"
-    }, {
-      "id" : "_YVVuYOKCEfCBWawNnQ4E_w",
-      "name" : "Wapro_Password"
-    }, {
-      "id" : "_hq9SwW16EfChkvInqLRHZA",
-      "name" : "Wapro_Port"
-    }, {
-      "id" : "_qjCM4m1dEfChkvInqLRHZA",
-      "name" : "Wapro_Schema"
-    }, {
-      "id" : "_qjCM4W1dEfChkvInqLRHZA",
-      "name" : "Wapro_User"
     } ]
   }, {
     "contextName" : "Test",
@@ -2478,31 +2428,6 @@
     } ]
   }, {
     "contextName" : "Production",
-    "repoId" : "_LOII8KxTEfGpjonidsgSow",
-    "parameterList" : [ {
-      "id" : "_qjCM421dEfChkvInqLRHZA",
-      "name" : "Wapro_BDD"
-    }, {
-      "id" : "_qjCM4G1dEfChkvInqLRHZA",
-      "name" : "Wapro_Host"
-    }, {
-      "id" : "_hq9SwG16EfChkvInqLRHZA",
-      "name" : "Wapro_JDBC"
-    }, {
-      "id" : "_YVVuYOKCEfCBWawNnQ4E_w",
-      "name" : "Wapro_Password"
-    }, {
-      "id" : "_hq9SwW16EfChkvInqLRHZA",
-      "name" : "Wapro_Port"
-    }, {
-      "id" : "_qjCM4m1dEfChkvInqLRHZA",
-      "name" : "Wapro_Schema"
-    }, {
-      "id" : "_qjCM4W1dEfChkvInqLRHZA",
-      "name" : "Wapro_User"
-    } ]
-  }, {
-    "contextName" : "Production",
     "repoId" : "_hPgZkLiTEe-W-dL5fDhv3g",
     "parameterList" : [ {
       "id" : "_hPucBriTEe-W-dL5fDhv3g",
@@ -3316,31 +3241,6 @@
     }, {
       "id" : "_qjCM4W1dEfChkvInqLRHZA",
       "name" : "Buitex_User"
-    } ]
-  }, {
-    "contextName" : "PROD",
-    "repoId" : "_LOII8KxTEfGpjonidsgSow",
-    "parameterList" : [ {
-      "id" : "_qjCM421dEfChkvInqLRHZA",
-      "name" : "Wapro_BDD"
-    }, {
-      "id" : "_qjCM4G1dEfChkvInqLRHZA",
-      "name" : "Wapro_Host"
-    }, {
-      "id" : "_hq9SwG16EfChkvInqLRHZA",
-      "name" : "Wapro_JDBC"
-    }, {
-      "id" : "_YVVuYOKCEfCBWawNnQ4E_w",
-      "name" : "Wapro_Password"
-    }, {
-      "id" : "_hq9SwW16EfChkvInqLRHZA",
-      "name" : "Wapro_Port"
-    }, {
-      "id" : "_qjCM4m1dEfChkvInqLRHZA",
-      "name" : "Wapro_Schema"
-    }, {
-      "id" : "_qjCM4W1dEfChkvInqLRHZA",
-      "name" : "Wapro_User"
     } ]
   }, {
     "contextName" : "PROD",
@@ -4160,31 +4060,6 @@
     } ]
   }, {
     "contextName" : "DEV",
-    "repoId" : "_LOII8KxTEfGpjonidsgSow",
-    "parameterList" : [ {
-      "id" : "_qjCM421dEfChkvInqLRHZA",
-      "name" : "Wapro_BDD"
-    }, {
-      "id" : "_qjCM4G1dEfChkvInqLRHZA",
-      "name" : "Wapro_Host"
-    }, {
-      "id" : "_hq9SwG16EfChkvInqLRHZA",
-      "name" : "Wapro_JDBC"
-    }, {
-      "id" : "_YVVuYOKCEfCBWawNnQ4E_w",
-      "name" : "Wapro_Password"
-    }, {
-      "id" : "_hq9SwW16EfChkvInqLRHZA",
-      "name" : "Wapro_Port"
-    }, {
-      "id" : "_qjCM4m1dEfChkvInqLRHZA",
-      "name" : "Wapro_Schema"
-    }, {
-      "id" : "_qjCM4W1dEfChkvInqLRHZA",
-      "name" : "Wapro_User"
-    } ]
-  }, {
-    "contextName" : "DEV",
     "repoId" : "_hPgZkLiTEe-W-dL5fDhv3g",
     "parameterList" : [ {
       "id" : "_tgoX5mY1EfCIQuZeKmJtYQ",
@@ -4998,31 +4873,6 @@
     }, {
       "id" : "_qjCM4W1dEfChkvInqLRHZA",
       "name" : "Buitex_User"
-    } ]
-  }, {
-    "contextName" : "Default",
-    "repoId" : "_LOII8KxTEfGpjonidsgSow",
-    "parameterList" : [ {
-      "id" : "_qjCM421dEfChkvInqLRHZA",
-      "name" : "Wapro_BDD"
-    }, {
-      "id" : "_qjCM4G1dEfChkvInqLRHZA",
-      "name" : "Wapro_Host"
-    }, {
-      "id" : "_hq9SwG16EfChkvInqLRHZA",
-      "name" : "Wapro_JDBC"
-    }, {
-      "id" : "_YVVuYOKCEfCBWawNnQ4E_w",
-      "name" : "Wapro_Password"
-    }, {
-      "id" : "_hq9SwW16EfChkvInqLRHZA",
-      "name" : "Wapro_Port"
-    }, {
-      "id" : "_qjCM4m1dEfChkvInqLRHZA",
-      "name" : "Wapro_Schema"
-    }, {
-      "id" : "_qjCM4W1dEfChkvInqLRHZA",
-      "name" : "Wapro_User"
     } ]
   }, {
     "contextName" : "Default",

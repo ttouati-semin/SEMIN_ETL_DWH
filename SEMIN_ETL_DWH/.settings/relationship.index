@@ -4458,10 +4458,6 @@
     "version" : "Latest",
     "type" : "schema"
   }, {
-    "id" : "_uR7B0MUzEfC2io2mzEp-Bg - ITEM",
-    "version" : "Latest",
-    "type" : "schema"
-  }, {
     "id" : "_uR7B0MUzEfC2io2mzEp-Bg - SALES",
     "version" : "Latest",
     "type" : "schema"
@@ -4764,10 +4760,6 @@
     "type" : "context"
   }, {
     "id" : "_J3G1YMSVEfCYP5oP3Pvz1w",
-    "version" : "Latest",
-    "type" : "context"
-  }, {
-    "id" : "_LOII8KxTEfGpjonidsgSow",
     "version" : "Latest",
     "type" : "context"
   }, {
