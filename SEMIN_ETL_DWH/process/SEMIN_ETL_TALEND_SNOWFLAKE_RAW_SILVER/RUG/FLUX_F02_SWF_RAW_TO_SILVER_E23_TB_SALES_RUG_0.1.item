@@ -15,7 +15,7 @@
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_oauthUserName" prompt="connection_SnowflakeRawRugCz_oauthUserName?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="" internalId="_-jmMK4doEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_regionID" prompt="connection_SnowflakeRawRugCz_regionID?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="" internalId="_-jmMLIdoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_role" prompt="connection_SnowflakeRawRugCz_role?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="R_DB_RAW_DATA_DEV_OW" internalId="_-jmMLYdoEfG2pZPgxvzMUQ"/>
-    <contextParameter comment="" name="connection_SnowflakeRawRugCz_schemaName" prompt="connection_SnowflakeRawRugCz_schemaName?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="RUG_CZ" internalId="_-jmMLodoEfG2pZPgxvzMUQ"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRugCz_schemaName" prompt="connection_SnowflakeRawRugCz_schemaName?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="RUG_CZ" internalId="_-jmMLodoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_UserId" prompt="connection_SnowflakeRawRugCz_UserId?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="S_TALEND_DEV" internalId="_-jmML4doEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_userPassword" prompt="connection_SnowflakeRawRugCz_userPassword?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_Password" value="enc:system.encryption.key.v1:kQ/KZm89UP73TkzBw9I9dCxkAGoZpoFPYW9aIifxiqbkuyWBcqjUYzscc0c=" internalId="_-jmzMIdoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_warehouse" prompt="connection_SnowflakeRawRugCz_warehouse?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="COMPUTE_ETL_DEV" internalId="_-jmzMYdoEfG2pZPgxvzMUQ"/>
@@ -79,7 +79,7 @@
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_oauthUserName" prompt="connection_SnowflakeRawRugCz_oauthUserName?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="" internalId="_-jp2kodoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_regionID" prompt="connection_SnowflakeRawRugCz_regionID?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="" internalId="_-jp2k4doEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_role" prompt="connection_SnowflakeRawRugCz_role?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="R_DB_RAW_DATA_QAT_OW" internalId="_-jp2lIdoEfG2pZPgxvzMUQ"/>
-    <contextParameter comment="" name="connection_SnowflakeRawRugCz_schemaName" prompt="connection_SnowflakeRawRugCz_schemaName?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="RUG_CZ" internalId="_-jp2lYdoEfG2pZPgxvzMUQ"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRugCz_schemaName" prompt="connection_SnowflakeRawRugCz_schemaName?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="RUG_CZ" internalId="_-jp2lYdoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_UserId" prompt="connection_SnowflakeRawRugCz_UserId?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="S_TALEND_QAT" internalId="_-jp2lodoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_userPassword" prompt="connection_SnowflakeRawRugCz_userPassword?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_Password" value="enc:system.encryption.key.v1:cgAVShyUh+vj+V38GvbT3/nvDLfA990aiDOZi0ZbeJZnnecCkydmyBi5Ddo=" internalId="_-jp2l4doEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_warehouse" prompt="connection_SnowflakeRawRugCz_warehouse?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="COMPUTE_ETL_QAT" internalId="_-jp2mIdoEfG2pZPgxvzMUQ"/>
@@ -143,7 +143,7 @@
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_oauthUserName" prompt="connection_SnowflakeRawRugCz_oauthUserName?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="" internalId="_-jqdsodoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_regionID" prompt="connection_SnowflakeRawRugCz_regionID?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="" internalId="_-jqds4doEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_role" prompt="connection_SnowflakeRawRugCz_role?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="R_DB_RAW_DATA_PROD_OW" internalId="_-jqdtIdoEfG2pZPgxvzMUQ"/>
-    <contextParameter comment="" name="connection_SnowflakeRawRugCz_schemaName" prompt="connection_SnowflakeRawRugCz_schemaName?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="RUG_CZ" internalId="_-jqdtYdoEfG2pZPgxvzMUQ"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRugCz_schemaName" prompt="connection_SnowflakeRawRugCz_schemaName?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="RUG_CZ" internalId="_-jqdtYdoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_UserId" prompt="connection_SnowflakeRawRugCz_UserId?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="S_TALEND_PROD" internalId="_-jqdtodoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_userPassword" prompt="connection_SnowflakeRawRugCz_userPassword?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_Password" value="enc:system.encryption.key.v1:ealRvoXTBbAgJ/hlywLOFDmAPGBymJsAoU9DzbQRtG/ntmQ6u8TvZdC42V8=" internalId="_-jqdt4doEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_warehouse" prompt="connection_SnowflakeRawRugCz_warehouse?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="COMPUTE_ETL_PROD" internalId="_-jqduIdoEfG2pZPgxvzMUQ"/>
@@ -1056,7 +1056,7 @@
     <elementParameter field="EXTERNAL" name="MAP" value=""/>
     <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
     <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
-    <elementParameter field="IMAGE" name="PREVIEW" value="_pCvrIIaqEfGld-N6gtN7zA-tMap_1-PREVIEW.bmp"/>
+    <elementParameter field="IMAGE" name="PREVIEW" value="_yHKHQOT3EfGywexce_sYcw-tMap_1-PREVIEW.bmp"/>
     <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true" show="false"/>
     <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false" show="false"/>
     <elementParameter field="TEXT" name="LEVENSHTEIN" value="0" show="false"/>
@@ -1186,7 +1186,7 @@
     <elementParameter field="EXTERNAL" name="MAP" value=""/>
     <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
     <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
-    <elementParameter field="IMAGE" name="PREVIEW" value="_pCvrIIaqEfGld-N6gtN7zA-tMap_3-PREVIEW.bmp"/>
+    <elementParameter field="IMAGE" name="PREVIEW" value="_yHKHQOT3EfGywexce_sYcw-tMap_3-PREVIEW.bmp"/>
     <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true" show="false"/>
     <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false" show="false"/>
     <elementParameter field="TEXT" name="LEVENSHTEIN" value="0" show="false"/>
@@ -1545,7 +1545,7 @@
     <elementParameter field="EXTERNAL" name="MAP" value=""/>
     <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
     <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
-    <elementParameter field="IMAGE" name="PREVIEW" value="_pCvrIIaqEfGld-N6gtN7zA-tMap_2-PREVIEW.bmp"/>
+    <elementParameter field="IMAGE" name="PREVIEW" value="_yHKHQOT3EfGywexce_sYcw-tMap_2-PREVIEW.bmp"/>
     <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true" show="false"/>
     <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false" show="false"/>
     <elementParameter field="TEXT" name="LEVENSHTEIN" value="0" show="false"/>

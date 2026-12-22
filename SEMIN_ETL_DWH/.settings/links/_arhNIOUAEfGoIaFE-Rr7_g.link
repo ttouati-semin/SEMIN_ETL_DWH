@@ -2,6 +2,64 @@
   "itemId" : "_arhNIOUAEfGoIaFE-Rr7_g",
   "contextList" : [ {
     "contextName" : "Developpement",
+    "repoId" : "_YzXeYO_lEfG6xec-IniZLg",
+    "parameterList" : [ {
+      "id" : "_J3Ve7MSVEfCYP5oP3Pvz1w",
+      "name" : "connection_SnowflakeRawRug_account"
+    }, {
+      "id" : "_J3Ve8cSVEfCYP5oP3Pvz1w",
+      "name" : "connection_SnowflakeRawRug_clientSecret"
+    }, {
+      "id" : "_J3Ve7cSVEfCYP5oP3Pvz1w",
+      "name" : "connection_SnowflakeRawRug_db"
+    }, {
+      "id" : "_J3Ve8sSVEfCYP5oP3Pvz1w",
+      "name" : "connection_SnowflakeRawRug_jdbcParameters"
+    }, {
+      "id" : "_J3Ve6MSVEfCYP5oP3Pvz1w",
+      "name" : "connection_SnowflakeRawRug_jdbcUrlSuffix"
+    }, {
+      "id" : "_J3Ve4cSVEfCYP5oP3Pvz1w",
+      "name" : "connection_SnowflakeRawRug_keyAlias"
+    }, {
+      "id" : "_J3Ve68SVEfCYP5oP3Pvz1w",
+      "name" : "connection_SnowflakeRawRug_loginTimeout"
+    }, {
+      "id" : "_J3Ve48SVEfCYP5oP3Pvz1w",
+      "name" : "connection_SnowflakeRawRug_oauthClientId"
+    }, {
+      "id" : "_J3Ve7sSVEfCYP5oP3Pvz1w",
+      "name" : "connection_SnowflakeRawRug_oauthPassword"
+    }, {
+      "id" : "_J3Ve4sSVEfCYP5oP3Pvz1w",
+      "name" : "connection_SnowflakeRawRug_oauthScope"
+    }, {
+      "id" : "_J3Ve6cSVEfCYP5oP3Pvz1w",
+      "name" : "connection_SnowflakeRawRug_oauthTokenEndpoint"
+    }, {
+      "id" : "_J3Ve8MSVEfCYP5oP3Pvz1w",
+      "name" : "connection_SnowflakeRawRug_oauthUserName"
+    }, {
+      "id" : "_J3Ve78SVEfCYP5oP3Pvz1w",
+      "name" : "connection_SnowflakeRawRug_regionID"
+    }, {
+      "id" : "_J3Ve5cSVEfCYP5oP3Pvz1w",
+      "name" : "connection_SnowflakeRawRug_role"
+    }, {
+      "id" : "_J3Ve5MSVEfCYP5oP3Pvz1w",
+      "name" : "connection_SnowflakeRawRug_schemaName"
+    }, {
+      "id" : "_J3Ve5sSVEfCYP5oP3Pvz1w",
+      "name" : "connection_SnowflakeRawRug_UserId"
+    }, {
+      "id" : "_J3Ve58SVEfCYP5oP3Pvz1w",
+      "name" : "connection_SnowflakeRawRug_userPassword"
+    }, {
+      "id" : "_J3Ve6sSVEfCYP5oP3Pvz1w",
+      "name" : "connection_SnowflakeRawRug_warehouse"
+    } ]
+  }, {
+    "contextName" : "Developpement",
     "repoId" : "_Qwm2gIdmEfGFzuHnmwGEdw",
     "parameterList" : [ {
       "id" : "_J3Ve7MSVEfCYP5oP3Pvz1w",
@@ -201,6 +259,64 @@
     } ]
   }, {
     "contextName" : "Test",
+    "repoId" : "_YzXeYO_lEfG6xec-IniZLg",
+    "parameterList" : [ {
+      "id" : "_eWJwjO-XEfCZB89YpWKlEA",
+      "name" : "connection_SnowflakeRawRug_account"
+    }, {
+      "id" : "_eWJwke-XEfCZB89YpWKlEA",
+      "name" : "connection_SnowflakeRawRug_clientSecret"
+    }, {
+      "id" : "_eWJwje-XEfCZB89YpWKlEA",
+      "name" : "connection_SnowflakeRawRug_db"
+    }, {
+      "id" : "_eWJwku-XEfCZB89YpWKlEA",
+      "name" : "connection_SnowflakeRawRug_jdbcParameters"
+    }, {
+      "id" : "_eWJwiO-XEfCZB89YpWKlEA",
+      "name" : "connection_SnowflakeRawRug_jdbcUrlSuffix"
+    }, {
+      "id" : "_eWJwge-XEfCZB89YpWKlEA",
+      "name" : "connection_SnowflakeRawRug_keyAlias"
+    }, {
+      "id" : "_eWJwi--XEfCZB89YpWKlEA",
+      "name" : "connection_SnowflakeRawRug_loginTimeout"
+    }, {
+      "id" : "_eWJwg--XEfCZB89YpWKlEA",
+      "name" : "connection_SnowflakeRawRug_oauthClientId"
+    }, {
+      "id" : "_eWJwju-XEfCZB89YpWKlEA",
+      "name" : "connection_SnowflakeRawRug_oauthPassword"
+    }, {
+      "id" : "_eWJwgu-XEfCZB89YpWKlEA",
+      "name" : "connection_SnowflakeRawRug_oauthScope"
+    }, {
+      "id" : "_eWJwie-XEfCZB89YpWKlEA",
+      "name" : "connection_SnowflakeRawRug_oauthTokenEndpoint"
+    }, {
+      "id" : "_eWJwkO-XEfCZB89YpWKlEA",
+      "name" : "connection_SnowflakeRawRug_oauthUserName"
+    }, {
+      "id" : "_eWJwj--XEfCZB89YpWKlEA",
+      "name" : "connection_SnowflakeRawRug_regionID"
+    }, {
+      "id" : "_eWJwhe-XEfCZB89YpWKlEA",
+      "name" : "connection_SnowflakeRawRug_role"
+    }, {
+      "id" : "_eWJwhO-XEfCZB89YpWKlEA",
+      "name" : "connection_SnowflakeRawRug_schemaName"
+    }, {
+      "id" : "_eWJwhu-XEfCZB89YpWKlEA",
+      "name" : "connection_SnowflakeRawRug_UserId"
+    }, {
+      "id" : "_eWJwh--XEfCZB89YpWKlEA",
+      "name" : "connection_SnowflakeRawRug_userPassword"
+    }, {
+      "id" : "_eWJwiu-XEfCZB89YpWKlEA",
+      "name" : "connection_SnowflakeRawRug_warehouse"
+    } ]
+  }, {
+    "contextName" : "Test",
     "repoId" : "_Qwm2gIdmEfGFzuHnmwGEdw",
     "parameterList" : [ {
       "id" : "_eWJwjO-XEfCZB89YpWKlEA",
@@ -397,6 +513,64 @@
     }, {
       "id" : "_TM9ZFu-YEfCZB89YpWKlEA",
       "name" : "talendLocalTech"
+    } ]
+  }, {
+    "contextName" : "Production",
+    "repoId" : "_YzXeYO_lEfG6xec-IniZLg",
+    "parameterList" : [ {
+      "id" : "_4mvIXPBbEfCf0tuMnsWqtA",
+      "name" : "connection_SnowflakeRawRug_account"
+    }, {
+      "id" : "_4mvIYfBbEfCf0tuMnsWqtA",
+      "name" : "connection_SnowflakeRawRug_clientSecret"
+    }, {
+      "id" : "_4mvIXfBbEfCf0tuMnsWqtA",
+      "name" : "connection_SnowflakeRawRug_db"
+    }, {
+      "id" : "_4mvIYvBbEfCf0tuMnsWqtA",
+      "name" : "connection_SnowflakeRawRug_jdbcParameters"
+    }, {
+      "id" : "_4mvIWPBbEfCf0tuMnsWqtA",
+      "name" : "connection_SnowflakeRawRug_jdbcUrlSuffix"
+    }, {
+      "id" : "_4mvIUfBbEfCf0tuMnsWqtA",
+      "name" : "connection_SnowflakeRawRug_keyAlias"
+    }, {
+      "id" : "_4mvIW_BbEfCf0tuMnsWqtA",
+      "name" : "connection_SnowflakeRawRug_loginTimeout"
+    }, {
+      "id" : "_4mvIU_BbEfCf0tuMnsWqtA",
+      "name" : "connection_SnowflakeRawRug_oauthClientId"
+    }, {
+      "id" : "_4mvIXvBbEfCf0tuMnsWqtA",
+      "name" : "connection_SnowflakeRawRug_oauthPassword"
+    }, {
+      "id" : "_4mvIUvBbEfCf0tuMnsWqtA",
+      "name" : "connection_SnowflakeRawRug_oauthScope"
+    }, {
+      "id" : "_4mvIWfBbEfCf0tuMnsWqtA",
+      "name" : "connection_SnowflakeRawRug_oauthTokenEndpoint"
+    }, {
+      "id" : "_4mvIYPBbEfCf0tuMnsWqtA",
+      "name" : "connection_SnowflakeRawRug_oauthUserName"
+    }, {
+      "id" : "_4mvIX_BbEfCf0tuMnsWqtA",
+      "name" : "connection_SnowflakeRawRug_regionID"
+    }, {
+      "id" : "_4mvIVfBbEfCf0tuMnsWqtA",
+      "name" : "connection_SnowflakeRawRug_role"
+    }, {
+      "id" : "_4mvIVPBbEfCf0tuMnsWqtA",
+      "name" : "connection_SnowflakeRawRug_schemaName"
+    }, {
+      "id" : "_4mvIVvBbEfCf0tuMnsWqtA",
+      "name" : "connection_SnowflakeRawRug_UserId"
+    }, {
+      "id" : "_4mvIV_BbEfCf0tuMnsWqtA",
+      "name" : "connection_SnowflakeRawRug_userPassword"
+    }, {
+      "id" : "_4mvIWvBbEfCf0tuMnsWqtA",
+      "name" : "connection_SnowflakeRawRug_warehouse"
     } ]
   }, {
     "contextName" : "Production",

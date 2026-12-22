@@ -15,7 +15,7 @@
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_oauthUserName" prompt="connection_SnowflakeRawRugCz_oauthUserName?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="" internalId="_z1jVNodoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_regionID" prompt="connection_SnowflakeRawRugCz_regionID?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="" internalId="_z1jVN4doEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_role" prompt="connection_SnowflakeRawRugCz_role?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="R_DB_RAW_DATA_DEV_OW" internalId="_z1jVOIdoEfG2pZPgxvzMUQ"/>
-    <contextParameter comment="" name="connection_SnowflakeRawRugCz_schemaName" prompt="connection_SnowflakeRawRugCz_schemaName?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="RUG_CZ" internalId="_z1jVOYdoEfG2pZPgxvzMUQ"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRugCz_schemaName" prompt="connection_SnowflakeRawRugCz_schemaName?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="RUG" internalId="_z1jVOYdoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_UserId" prompt="connection_SnowflakeRawRugCz_UserId?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="S_TALEND_DEV" internalId="_z1jVOodoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_userPassword" prompt="connection_SnowflakeRawRugCz_userPassword?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_Password" value="enc:system.encryption.key.v1:SJvpy3zxqAzg4R5zWP4QiLODRdrvlfheBY/EVNYc/JimYVwvjNM2ruem378=" internalId="_z1jVO4doEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_warehouse" prompt="connection_SnowflakeRawRugCz_warehouse?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="COMPUTE_ETL_DEV" internalId="_z1jVPIdoEfG2pZPgxvzMUQ"/>
@@ -63,6 +63,16 @@
     <contextParameter comment="" name="talendLocalStage" prompt="talendLocalStage?" promptNeeded="false" repositoryContextId="_NoQWUMSWEfCYP5oP3Pvz1w" type="id_Directory" value="D:/Talend_Local_Files/Local_Stage/" internalId="_z1jVZodoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="talendLocalTech" prompt="talendLocalTech?" promptNeeded="false" repositoryContextId="_NoQWUMSWEfCYP5oP3Pvz1w" type="id_Directory" value="D:/Talend_Local_Files/Technique/" internalId="_z1jVZ4doEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="filialeSchemaName" prompt="filialeSchemaName?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="RUG_CZ" internalId="_3TGmMIvrEfGz95y0wxomIQ"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_jdbcUrlSuffix" prompt="connection_SnowflakeRawRug_jdbcUrlSuffix?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value=".snowflakecomputing.com" internalId="_cA1mUO_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_role" prompt="connection_SnowflakeRawRug_role?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="R_DB_RAW_DATA_DEV_OW" internalId="_cA1mUe_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_account" prompt="connection_SnowflakeRawRug_account?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="https://QMKZKFX-HG22197" internalId="_cA1mUu_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_loginTimeout" prompt="connection_SnowflakeRawRug_loginTimeout?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_Integer" value="15" internalId="_cA1mU-_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_jdbcParameters" prompt="connection_SnowflakeRawRug_jdbcParameters?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="" internalId="_cA1mVO_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_keyAlias" prompt="connection_SnowflakeRawRug_keyAlias?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="snowflake_key" internalId="_cA1mVe_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_UserId" prompt="connection_SnowflakeRawRug_UserId?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="S_TALEND_DEV" internalId="_cA1mVu_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_warehouse" prompt="connection_SnowflakeRawRug_warehouse?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="COMPUTE_ETL_DEV" internalId="_cA1mV-_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_db" prompt="connection_SnowflakeRawRug_db?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="DB_RAW_DATA_DEV" internalId="_cA1mWO_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_schemaName" prompt="connection_SnowflakeRawRug_schemaName?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="RUG" internalId="_cA1mWe_tEfG6xec-IniZLg"/>
   </context>
   <context confirmationNeeded="false" hide="false" name="Test">
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_account" prompt="connection_SnowflakeRawRugCz_account?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="https://QMKZKFX-HG22197" internalId="_z1jVaIdoEfG2pZPgxvzMUQ"/>
@@ -79,7 +89,7 @@
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_oauthUserName" prompt="connection_SnowflakeRawRugCz_oauthUserName?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="" internalId="_z1jVc4doEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_regionID" prompt="connection_SnowflakeRawRugCz_regionID?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="" internalId="_z1jVdIdoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_role" prompt="connection_SnowflakeRawRugCz_role?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="R_DB_RAW_DATA_QAT_OW" internalId="_z1jVdYdoEfG2pZPgxvzMUQ"/>
-    <contextParameter comment="" name="connection_SnowflakeRawRugCz_schemaName" prompt="connection_SnowflakeRawRugCz_schemaName?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="RUG_CZ" internalId="_z1jVdodoEfG2pZPgxvzMUQ"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRugCz_schemaName" prompt="connection_SnowflakeRawRugCz_schemaName?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="RUG" internalId="_z1jVdodoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_UserId" prompt="connection_SnowflakeRawRugCz_UserId?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="S_TALEND_QAT" internalId="_z1jVd4doEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_userPassword" prompt="connection_SnowflakeRawRugCz_userPassword?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_Password" value="enc:system.encryption.key.v1:RTrdewNsu0aci4K8Bm9fEdqwgFRzUCICyP7qrDzzMrx2YXrh36C9Cjlc0so=" internalId="_z1jVeIdoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_warehouse" prompt="connection_SnowflakeRawRugCz_warehouse?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="COMPUTE_ETL_QAT" internalId="_z1jVeYdoEfG2pZPgxvzMUQ"/>
@@ -127,6 +137,16 @@
     <contextParameter comment="" name="talendLocalStage" prompt="talendLocalStage?" promptNeeded="false" repositoryContextId="_NoQWUMSWEfCYP5oP3Pvz1w" type="id_Directory" value="D:/Talend_Local_Files/Local_Stage/" internalId="_z1jVo4doEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="talendLocalTech" prompt="talendLocalTech?" promptNeeded="false" repositoryContextId="_NoQWUMSWEfCYP5oP3Pvz1w" type="id_Directory" value="D:/Talend_Local_Files/Technique/" internalId="_z1jVpIdoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="filialeSchemaName" prompt="filialeSchemaName?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="RUG_CZ" internalId="_3THNQIvrEfGz95y0wxomIQ"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_jdbcUrlSuffix" prompt="connection_SnowflakeRawRug_jdbcUrlSuffix?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value=".snowflakecomputing.com" internalId="_cA1mWu_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_role" prompt="connection_SnowflakeRawRug_role?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="R_DB_RAW_DATA_QAT_OW" internalId="_cA1mW-_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_account" prompt="connection_SnowflakeRawRug_account?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="https://QMKZKFX-HG22197" internalId="_cA1mXO_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_loginTimeout" prompt="connection_SnowflakeRawRug_loginTimeout?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_Integer" value="15" internalId="_cA1mXe_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_jdbcParameters" prompt="connection_SnowflakeRawRug_jdbcParameters?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="" internalId="_cA1mXu_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_keyAlias" prompt="connection_SnowflakeRawRug_keyAlias?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="Talend_QAT" internalId="_cA1mX-_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_UserId" prompt="connection_SnowflakeRawRug_UserId?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="S_TALEND_QAT" internalId="_cA1mYO_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_warehouse" prompt="connection_SnowflakeRawRug_warehouse?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="COMPUTE_ETL_QAT" internalId="_cA1mYe_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_db" prompt="connection_SnowflakeRawRug_db?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="DB_RAW_DATA_QAT" internalId="_cA1mYu_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_schemaName" prompt="connection_SnowflakeRawRug_schemaName?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="RUG" internalId="_cA1mY-_tEfG6xec-IniZLg"/>
   </context>
   <context confirmationNeeded="false" hide="false" name="Production">
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_account" prompt="connection_SnowflakeRawRugCz_account?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="https://QMKZKFX-HG22197" internalId="_z1jVpYdoEfG2pZPgxvzMUQ"/>
@@ -143,7 +163,7 @@
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_oauthUserName" prompt="connection_SnowflakeRawRugCz_oauthUserName?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="" internalId="_z1j8JYdoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_regionID" prompt="connection_SnowflakeRawRugCz_regionID?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="" internalId="_z1j8JodoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_role" prompt="connection_SnowflakeRawRugCz_role?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="R_DB_RAW_DATA_PROD_OW" internalId="_z1j8J4doEfG2pZPgxvzMUQ"/>
-    <contextParameter comment="" name="connection_SnowflakeRawRugCz_schemaName" prompt="connection_SnowflakeRawRugCz_schemaName?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="RUG_CZ" internalId="_z1j8KIdoEfG2pZPgxvzMUQ"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRugCz_schemaName" prompt="connection_SnowflakeRawRugCz_schemaName?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="RUG" internalId="_z1j8KIdoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_UserId" prompt="connection_SnowflakeRawRugCz_UserId?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="S_TALEND_PROD" internalId="_z1j8KYdoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_userPassword" prompt="connection_SnowflakeRawRugCz_userPassword?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_Password" value="enc:system.encryption.key.v1:A+c8cvwYHOCSwpA0Z7LyP+WG1ntBcyRa7ZHTVyiVnRgrfsI1KNlGf0rV+gI=" internalId="_z1j8KodoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="connection_SnowflakeRawRugCz_warehouse" prompt="connection_SnowflakeRawRugCz_warehouse?" promptNeeded="false" repositoryContextId="_Qwm2gIdmEfGFzuHnmwGEdw" type="id_String" value="COMPUTE_ETL_PROD" internalId="_z1j8K4doEfG2pZPgxvzMUQ"/>
@@ -191,6 +211,16 @@
     <contextParameter comment="" name="talendLocalStage" prompt="talendLocalStage?" promptNeeded="false" repositoryContextId="_NoQWUMSWEfCYP5oP3Pvz1w" type="id_Directory" value="D:/Talend_Local_Files/Local_Stage/" internalId="_z1j8VYdoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="talendLocalTech" prompt="talendLocalTech?" promptNeeded="false" repositoryContextId="_NoQWUMSWEfCYP5oP3Pvz1w" type="id_Directory" value="D:/Talend_Local_Files/Technique/" internalId="_z1j8VodoEfG2pZPgxvzMUQ"/>
     <contextParameter comment="" name="filialeSchemaName" prompt="filialeSchemaName?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="RUG_CZ" internalId="_3THNQYvrEfGz95y0wxomIQ"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_jdbcUrlSuffix" prompt="connection_SnowflakeRawRug_jdbcUrlSuffix?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value=".snowflakecomputing.com" internalId="_cA2NYO_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_role" prompt="connection_SnowflakeRawRug_role?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="R_DB_RAW_DATA_PROD_OW" internalId="_cA2NYe_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_account" prompt="connection_SnowflakeRawRug_account?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="https://QMKZKFX-HG22197" internalId="_cA2NYu_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_loginTimeout" prompt="connection_SnowflakeRawRug_loginTimeout?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_Integer" value="15" internalId="_cA2NY-_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_jdbcParameters" prompt="connection_SnowflakeRawRug_jdbcParameters?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="" internalId="_cA2NZO_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_keyAlias" prompt="connection_SnowflakeRawRug_keyAlias?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="snowflake_key" internalId="_cA2NZe_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_UserId" prompt="connection_SnowflakeRawRug_UserId?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="S_TALEND_PROD" internalId="_cA2NZu_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_warehouse" prompt="connection_SnowflakeRawRug_warehouse?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="COMPUTE_ETL_PROD" internalId="_cA2NZ-_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_db" prompt="connection_SnowflakeRawRug_db?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="DB_RAW_DATA_PROD" internalId="_cA2NaO_tEfG6xec-IniZLg"/>
+    <contextParameter comment="" name="connection_SnowflakeRawRug_schemaName" prompt="connection_SnowflakeRawRug_schemaName?" promptNeeded="false" repositoryContextId="_YzXeYO_lEfG6xec-IniZLg" type="id_String" value="RUG" internalId="_cA2Nae_tEfG6xec-IniZLg"/>
   </context>
   <parameters>
     <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" value="Info" show="false"/>
@@ -311,36 +341,48 @@
   </node>
   <node componentName="SnowflakeConnection" componentVersion="1" offsetLabelX="0" offsetLabelY="0" posX="440" posY="80">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBConnection_1" show="false"/>
+    <elementParameter field="TEXT" name="COMPONENT_NAME" value="SnowflakeConnection" show="false"/>
     <elementParameter field="TECHNICAL" name="TACOKIT_COMPONENT_ID" value="c25vd2ZsYWtlI1Nub3dmbGFrZSNJbnB1dAConnection" show="false"/>
+    <elementParameter field="TEXT" name="VERSION" value="1" show="false"/>
+    <elementParameter field="TEXT" name="FAMILY" value="Snowflake" show="false"/>
+    <elementParameter field="CHECK" name="START" value="false" show="false"/>
+    <elementParameter field="CHECK" name="STARTABLE" value="true" show="false"/>
+    <elementParameter field="CHECK" name="SUBTREE_START" value="true" show="false"/>
+    <elementParameter field="CHECK" name="END_OF_FLOW" value="true" show="false"/>
+    <elementParameter field="TEXT" name="HELP" value="HELP" show="false"/>
+    <elementParameter field="DIRECTORY" name="IREPORT_PATH" value="" show="false"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" value="_xfQwYO_lEfG6xec-IniZLg"/>
     <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="" show="false"/>
     <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
     <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
     <elementParameter field="TEXT" name="LABEL" value="RAW_Open"/>
     <elementParameter field="CHECK" name="INFORMATION" value="true"/>
     <elementParameter field="MEMO" name="COMMENT" value="Schéma dynamique en paramètre (context.filialeSchemaName)"/>
-    <elementParameter field="TEXT" name="configuration.account" value="context.connection_SnowflakeRawRugCz_account"/>
+    <elementParameter field="TEXT" name="configuration.account" value="context.connection_SnowflakeRawRug_account"/>
     <elementParameter field="CLOSED_LIST" name="configuration.snowflakeAuth.authenticationType" value="KEY_PAIR"/>
-    <elementParameter field="TEXT" name="configuration.snowflakeAuth.userId" value="context.connection_SnowflakeRawRugCz_UserId"/>
-    <elementParameter field="PASSWORD" name="configuration.snowflakeAuth.password" value="context.connection_SnowflakeRawRugCz_userPassword" show="false"/>
-    <elementParameter field="TEXT" name="configuration.snowflakeAuth.keyAlias" value="context.connection_SnowflakeRawRugCz_keyAlias"/>
-    <elementParameter field="TEXT" name="configuration.snowflakeAuth.oauthTokenEndpoint" value="context.connection_SnowflakeRawRugCz_oauthTokenEndpoint" show="false"/>
-    <elementParameter field="TEXT" name="configuration.snowflakeAuth.clientId" value="context.connection_SnowflakeRawRugCz_oauthClientId" show="false"/>
-    <elementParameter field="PASSWORD" name="configuration.snowflakeAuth.clientSecret" value="context.connection_SnowflakeRawRugCz_clientSecret" show="false"/>
+    <elementParameter field="TEXT" name="configuration.snowflakeAuth.userId" value="context.connection_SnowflakeRawRug_UserId"/>
+    <elementParameter field="PASSWORD" name="configuration.snowflakeAuth.password" value="enc:system.encryption.key.v1:zU/sJQJmHJLGYHsTbiOaL0BhP95QVJEvlwotKeIIrreSYoPdVmGJFT6KX0JFiA==" show="false"/>
+    <elementParameter field="TEXT" name="configuration.snowflakeAuth.keyAlias" value="context.connection_SnowflakeRawRug_keyAlias"/>
+    <elementParameter field="TEXT" name="configuration.snowflakeAuth.oauthTokenEndpoint" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="configuration.snowflakeAuth.clientId" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="configuration.snowflakeAuth.clientSecret" value="enc:system.encryption.key.v1:9MNMxmZxm8VUQoPBYxPzA+z7ErdPzRUwpp3WnEEF" show="false"/>
     <elementParameter field="CLOSED_LIST" name="configuration.snowflakeAuth.grantType" value="CLIENT_CREDENTIALS" show="false"/>
-    <elementParameter field="TEXT" name="configuration.snowflakeAuth.oauthUsername" value="context.connection_SnowflakeRawRugCz_oauthUserName" show="false"/>
-    <elementParameter field="PASSWORD" name="configuration.snowflakeAuth.oauthPassword" value="context.connection_SnowflakeRawRugCz_oauthPassword" show="false"/>
-    <elementParameter field="TEXT" name="configuration.snowflakeAuth.scope" value="context.connection_SnowflakeRawRugCz_oauthScope" show="false"/>
-    <elementParameter field="TEXT" name="configuration.warehouse" value="context.connection_SnowflakeRawRugCz_warehouse"/>
-    <elementParameter field="TEXT" name="configuration.dbSchema" value="context.filialeSchemaName"/>
-    <elementParameter field="TEXT" name="configuration.database" value="context.connection_SnowflakeRawRugCz_db"/>
+    <elementParameter field="TEXT" name="configuration.snowflakeAuth.oauthUsername" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="configuration.snowflakeAuth.oauthPassword" value="enc:system.encryption.key.v1:/F6mxESppaRz44j3emwTN6+cp3JS5Q4HAlFKxtvr" show="false"/>
+    <elementParameter field="TEXT" name="configuration.snowflakeAuth.scope" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="configuration.warehouse" value="context.connection_SnowflakeRawRug_warehouse"/>
+    <elementParameter field="TEXT" name="configuration.dbSchema" value="context.connection_SnowflakeRawRug_schemaName"/>
+    <elementParameter field="TEXT" name="configuration.database" value="context.connection_SnowflakeRawRug_db"/>
     <elementParameter field="CHECK" name="configuration.shareConnection" value="false"/>
     <elementParameter field="TEXT" name="configuration.sharedConnectionName" value="&quot;&quot;" show="false"/>
     <elementParameter field="CHECK" name="configuration.autoCommit" value="true"/>
-    <elementParameter field="TEXT" name="configuration.jdbcParameters" value="context.connection_SnowflakeRawRugCz_jdbcParameters"/>
-    <elementParameter field="TEXT" name="configuration.loginTimeout" value="context.connection_SnowflakeRawRugCz_loginTimeout"/>
-    <elementParameter field="TEXT" name="configuration.role" value="context.connection_SnowflakeRawRugCz_role"/>
-    <elementParameter field="TEXT" name="configuration.jdbcUrlSuffix" value="context.connection_SnowflakeRawRugCz_jdbcUrlSuffix"/>
+    <elementParameter field="TEXT" name="configuration.jdbcParameters" value="context.connection_SnowflakeRawRug_jdbcParameters"/>
+    <elementParameter field="TEXT" name="configuration.loginTimeout" value="context.connection_SnowflakeRawRug_loginTimeout"/>
+    <elementParameter field="TEXT" name="configuration.role" value="context.connection_SnowflakeRawRug_role"/>
+    <elementParameter field="TEXT" name="configuration.jdbcUrlSuffix" value="context.connection_SnowflakeRawRug_jdbcUrlSuffix"/>
     <elementParameter field="TECHNICAL" name="configuration.__version" value="-1" show="false"/>
+    <elementParameter field="TEXT" name="___TACOKIT_COMPONENT_PLUGIN_NAME___" value="snowflake" show="false"/>
     <metadata connector="FLOW" name="tDBConnection_1"/>
     <metadata connector="LOOKUP" name="LOOKUP"/>
     <metadata connector="MERGE" name="MERGE"/>
@@ -663,7 +705,7 @@
     <elementParameter field="EXTERNAL" name="MAP" value=""/>
     <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
     <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
-    <elementParameter field="IMAGE" name="PREVIEW" value="_IokbINh1EfGxvYzmuZUAjQ-tMap_1-PREVIEW.bmp"/>
+    <elementParameter field="IMAGE" name="PREVIEW" value="_HPWvYOUAEfGoIaFE-Rr7_g-tMap_1-PREVIEW.bmp"/>
     <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true" show="false"/>
     <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false" show="false"/>
     <elementParameter field="TEXT" name="LEVENSHTEIN" value="0" show="false"/>
@@ -1125,7 +1167,7 @@
     <elementParameter field="EXTERNAL" name="MAP" value=""/>
     <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
     <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
-    <elementParameter field="IMAGE" name="PREVIEW" value="_IokbINh1EfGxvYzmuZUAjQ-tMap_3-PREVIEW.bmp"/>
+    <elementParameter field="IMAGE" name="PREVIEW" value="_HPWvYOUAEfGoIaFE-Rr7_g-tMap_3-PREVIEW.bmp"/>
     <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true" show="false"/>
     <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false" show="false"/>
     <elementParameter field="TEXT" name="LEVENSHTEIN" value="0" show="false"/>
@@ -1351,77 +1393,8 @@
       <column comment="" key="false" length="16777216" name="MARCHE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="16777216" usefulColumn="true">
         <additionalField key="AVRO_TECHNICAL_KEY" value="MARCHE"/>
       </column>
-      <column comment="" key="false" length="255" name="TELEX_NO" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TELEX_NO"/>
-      </column>
-      <column comment="" key="false" length="255" name="DOCUMENT_SENDING_PROFILE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="DOCUMENT_SENDING_PROFILE"/>
-      </column>
-      <column comment="" key="false" length="255" name="FIN__CHARGE_TERMS_CODE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="FIN__CHARGE_TERMS_CODE"/>
-      </column>
-      <column comment="" key="false" length="255" name="SHIPMENT_METHOD_CODE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="SHIPMENT_METHOD_CODE"/>
-      </column>
-      <column comment="" key="false" length="255" name="SHIPPING_AGENT_CODE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="SHIPPING_AGENT_CODE"/>
-      </column>
-      <column comment="" key="false" length="255" name="PLACE_OF_EXPORT" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="PLACE_OF_EXPORT"/>
-      </column>
-      <column comment="" key="false" length="255" name="CUSTOMER_DISC__GROUP" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="CUSTOMER_DISC__GROUP"/>
-      </column>
       <column comment="" key="false" length="-1" name="BLOCKED" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
         <additionalField key="AVRO_TECHNICAL_KEY" value="BLOCKED"/>
-      </column>
-      <column comment="" key="false" length="255" name="TELEX_ANSWER_BACK" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TELEX_ANSWER_BACK"/>
-      </column>
-      <column comment="" key="false" length="255" name="HOME_PAGE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="HOME_PAGE"/>
-      </column>
-      <column comment="" key="false" length="255" name="REMINDER_TERMS_CODE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="REMINDER_TERMS_CODE"/>
-      </column>
-      <column comment="" key="false" length="-1" name="BLOCK_PAYMENT_TOLERANCE" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="BLOCK_PAYMENT_TOLERANCE"/>
-      </column>
-      <column comment="" key="false" length="255" name="PREFERRED_BANK_ACCOUNT" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="PREFERRED_BANK_ACCOUNT"/>
-      </column>
-      <column comment="" key="false" length="-1" name="SHIPPING_ADVICE" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="SHIPPING_ADVICE"/>
-      </column>
-      <column comment="" key="false" length="255" name="HEURES_DE_LIVRAISON" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="HEURES_DE_LIVRAISON"/>
-      </column>
-      <column comment="" key="false" length="255" name="JOURS_DE_LIVRAISON" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="JOURS_DE_LIVRAISON"/>
-      </column>
-      <column comment="" key="false" length="255" name="COMMENTAIRE_LIVRAISON" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="COMMENTAIRE_LIVRAISON"/>
-      </column>
-      <column comment="" key="false" length="-1" name="DATE_REDRESSEMENT" nullable="true" pattern="&quot;yyyy-MM-dd&quot;" precision="-1" type="id_Date" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="DATE_REDRESSEMENT"/>
-      </column>
-      <column comment="" key="false" length="255" name="MODE_DE_TRANSPORT" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="MODE_DE_TRANSPORT"/>
-      </column>
-      <column comment="" key="false" length="-1" name="TYPE_MAGASIN" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TYPE_MAGASIN"/>
-      </column>
-      <column comment="" key="false" length="255" name="TYPE_DE_FACTURE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TYPE_DE_FACTURE"/>
-      </column>
-      <column comment="" key="false" length="-1" name="PRINT_AR" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="PRINT_AR"/>
-      </column>
-      <column comment="" key="false" length="-1" name="TYPE_ENVOI" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TYPE_ENVOI"/>
-      </column>
-      <column comment="" key="false" length="-1" name="QUALIFICATION_STATUS" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="QUALIFICATION_STATUS"/>
       </column>
       <column comment="" key="false" length="-1" name="OPALEAN_INTEGRATION" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
         <additionalField key="AVRO_TECHNICAL_KEY" value="OPALEAN_INTEGRATION"/>
@@ -1521,30 +1494,7 @@
         <mapperTableEntries name="CATEGORIE_CLIENT" expression="customer_enriched1.CATEGORIE_CLIENT" type="id_String" nullable="true"/>
         <mapperTableEntries name="CIRCUIT" expression="customer_enriched1.CIRCUIT" type="id_String" nullable="true"/>
         <mapperTableEntries name="MARCHE" expression="customer_enriched1.MARCHE" type="id_String" nullable="true"/>
-        <mapperTableEntries name="TELEX_NO" expression="customer_enriched1.TELEX_NO" type="id_String" nullable="true"/>
-        <mapperTableEntries name="DOCUMENT_SENDING_PROFILE" expression="customer_enriched1.DOCUMENT_SENDING_PROFILE" type="id_String" nullable="true"/>
-        <mapperTableEntries name="FIN__CHARGE_TERMS_CODE" expression="customer_enriched1.FIN__CHARGE_TERMS_CODE" type="id_String" nullable="true"/>
-        <mapperTableEntries name="SHIPMENT_METHOD_CODE" expression="customer_enriched1.SHIPMENT_METHOD_CODE" type="id_String" nullable="true"/>
-        <mapperTableEntries name="SHIPPING_AGENT_CODE" expression="customer_enriched1.SHIPPING_AGENT_CODE" type="id_String" nullable="true"/>
-        <mapperTableEntries name="PLACE_OF_EXPORT" expression="customer_enriched1.PLACE_OF_EXPORT" type="id_String" nullable="true"/>
-        <mapperTableEntries name="CUSTOMER_DISC__GROUP" expression="customer_enriched1.CUSTOMER_DISC__GROUP" type="id_String" nullable="true"/>
         <mapperTableEntries name="BLOCKED" expression="customer_enriched1.BLOCKED" type="id_Double" nullable="true"/>
-        <mapperTableEntries name="TELEX_ANSWER_BACK" expression="customer_enriched1.TELEX_ANSWER_BACK" type="id_String" nullable="true"/>
-        <mapperTableEntries name="HOME_PAGE" expression="customer_enriched1.HOME_PAGE" type="id_String" nullable="true"/>
-        <mapperTableEntries name="REMINDER_TERMS_CODE" expression="customer_enriched1.REMINDER_TERMS_CODE" type="id_String" nullable="true"/>
-        <mapperTableEntries name="BLOCK_PAYMENT_TOLERANCE" expression="customer_enriched1.BLOCK_PAYMENT_TOLERANCE" type="id_Double" nullable="true"/>
-        <mapperTableEntries name="PREFERRED_BANK_ACCOUNT" expression="customer_enriched1.PREFERRED_BANK_ACCOUNT" type="id_String" nullable="true"/>
-        <mapperTableEntries name="SHIPPING_ADVICE" expression="customer_enriched1.SHIPPING_ADVICE" type="id_Double" nullable="true"/>
-        <mapperTableEntries name="HEURES_DE_LIVRAISON" expression="customer_enriched1.HEURES_DE_LIVRAISON" type="id_String" nullable="true"/>
-        <mapperTableEntries name="JOURS_DE_LIVRAISON" expression="customer_enriched1.JOURS_DE_LIVRAISON" type="id_String" nullable="true"/>
-        <mapperTableEntries name="COMMENTAIRE_LIVRAISON" expression="customer_enriched1.COMMENTAIRE_LIVRAISON" type="id_String" nullable="true"/>
-        <mapperTableEntries name="DATE_REDRESSEMENT" expression="customer_enriched1.DATE_REDRESSEMENT" type="id_Date" nullable="true"/>
-        <mapperTableEntries name="MODE_DE_TRANSPORT" expression="customer_enriched1.MODE_DE_TRANSPORT" type="id_String" nullable="true"/>
-        <mapperTableEntries name="TYPE_MAGASIN" expression="customer_enriched1.TYPE_MAGASIN" type="id_Double" nullable="true"/>
-        <mapperTableEntries name="TYPE_DE_FACTURE" expression="customer_enriched1.TYPE_DE_FACTURE" type="id_String" nullable="true"/>
-        <mapperTableEntries name="PRINT_AR" expression="customer_enriched1.PRINT_AR" type="id_Double" nullable="true"/>
-        <mapperTableEntries name="TYPE_ENVOI" expression="customer_enriched1.TYPE_ENVOI" type="id_Double" nullable="true"/>
-        <mapperTableEntries name="QUALIFICATION_STATUS" expression="customer_enriched1.QUALIFICATION_STATUS" type="id_Double" nullable="true"/>
         <mapperTableEntries name="OPALEAN_INTEGRATION" expression="customer_enriched1.OPALEAN_INTEGRATION" type="id_Double" nullable="true"/>
         <mapperTableEntries name="PAYS" expression="customer_enriched1.PAYS" type="id_String" nullable="true"/>
         <mapperTableEntries name="PAYS_GEOGRAPHIE" expression="customer_enriched1.PAYS_GEOGRAPHIE" type="id_String" nullable="true"/>
@@ -1934,77 +1884,8 @@
       <column comment="" key="false" length="16777216" name="MARCHE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="16777216" usefulColumn="true">
         <additionalField key="AVRO_TECHNICAL_KEY" value="MARCHE"/>
       </column>
-      <column comment="" key="false" length="255" name="TELEX_NO" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TELEX_NO"/>
-      </column>
-      <column comment="" key="false" length="255" name="DOCUMENT_SENDING_PROFILE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="DOCUMENT_SENDING_PROFILE"/>
-      </column>
-      <column comment="" key="false" length="255" name="FIN__CHARGE_TERMS_CODE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="FIN__CHARGE_TERMS_CODE"/>
-      </column>
-      <column comment="" key="false" length="255" name="SHIPMENT_METHOD_CODE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="SHIPMENT_METHOD_CODE"/>
-      </column>
-      <column comment="" key="false" length="255" name="SHIPPING_AGENT_CODE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="SHIPPING_AGENT_CODE"/>
-      </column>
-      <column comment="" key="false" length="255" name="PLACE_OF_EXPORT" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="PLACE_OF_EXPORT"/>
-      </column>
-      <column comment="" key="false" length="255" name="CUSTOMER_DISC__GROUP" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="CUSTOMER_DISC__GROUP"/>
-      </column>
       <column comment="" key="false" length="-1" name="BLOCKED" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
         <additionalField key="AVRO_TECHNICAL_KEY" value="BLOCKED"/>
-      </column>
-      <column comment="" key="false" length="255" name="TELEX_ANSWER_BACK" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TELEX_ANSWER_BACK"/>
-      </column>
-      <column comment="" key="false" length="255" name="HOME_PAGE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="HOME_PAGE"/>
-      </column>
-      <column comment="" key="false" length="255" name="REMINDER_TERMS_CODE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="REMINDER_TERMS_CODE"/>
-      </column>
-      <column comment="" key="false" length="-1" name="BLOCK_PAYMENT_TOLERANCE" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="BLOCK_PAYMENT_TOLERANCE"/>
-      </column>
-      <column comment="" key="false" length="255" name="PREFERRED_BANK_ACCOUNT" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="PREFERRED_BANK_ACCOUNT"/>
-      </column>
-      <column comment="" key="false" length="-1" name="SHIPPING_ADVICE" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="SHIPPING_ADVICE"/>
-      </column>
-      <column comment="" key="false" length="255" name="HEURES_DE_LIVRAISON" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="HEURES_DE_LIVRAISON"/>
-      </column>
-      <column comment="" key="false" length="255" name="JOURS_DE_LIVRAISON" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="JOURS_DE_LIVRAISON"/>
-      </column>
-      <column comment="" key="false" length="255" name="COMMENTAIRE_LIVRAISON" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="COMMENTAIRE_LIVRAISON"/>
-      </column>
-      <column comment="" key="false" length="-1" name="DATE_REDRESSEMENT" nullable="true" pattern="&quot;yyyy-MM-dd&quot;" precision="-1" type="id_Date" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="DATE_REDRESSEMENT"/>
-      </column>
-      <column comment="" key="false" length="255" name="MODE_DE_TRANSPORT" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="MODE_DE_TRANSPORT"/>
-      </column>
-      <column comment="" key="false" length="-1" name="TYPE_MAGASIN" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TYPE_MAGASIN"/>
-      </column>
-      <column comment="" key="false" length="255" name="TYPE_DE_FACTURE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TYPE_DE_FACTURE"/>
-      </column>
-      <column comment="" key="false" length="-1" name="PRINT_AR" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="PRINT_AR"/>
-      </column>
-      <column comment="" key="false" length="-1" name="TYPE_ENVOI" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TYPE_ENVOI"/>
-      </column>
-      <column comment="" key="false" length="-1" name="QUALIFICATION_STATUS" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="QUALIFICATION_STATUS"/>
       </column>
       <column comment="" key="false" length="-1" name="OPALEAN_INTEGRATION" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
         <additionalField key="AVRO_TECHNICAL_KEY" value="OPALEAN_INTEGRATION"/>
@@ -2104,7 +1985,7 @@
     <elementParameter field="EXTERNAL" name="MAP" value=""/>
     <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
     <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
-    <elementParameter field="IMAGE" name="PREVIEW" value="_IokbINh1EfGxvYzmuZUAjQ-tMap_2-PREVIEW.bmp"/>
+    <elementParameter field="IMAGE" name="PREVIEW" value="_HPWvYOUAEfGoIaFE-Rr7_g-tMap_2-PREVIEW.bmp"/>
     <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true" show="false"/>
     <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false" show="false"/>
     <elementParameter field="TEXT" name="LEVENSHTEIN" value="0" show="false"/>
@@ -2477,7 +2358,7 @@
     <elementParameter field="EXTERNAL" name="MAP" value=""/>
     <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
     <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
-    <elementParameter field="IMAGE" name="PREVIEW" value="_IokbINh1EfGxvYzmuZUAjQ-tMap_4-PREVIEW.bmp"/>
+    <elementParameter field="IMAGE" name="PREVIEW" value="_HPWvYOUAEfGoIaFE-Rr7_g-tMap_4-PREVIEW.bmp"/>
     <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true" show="false"/>
     <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false" show="false"/>
     <elementParameter field="TEXT" name="LEVENSHTEIN" value="0" show="false"/>
@@ -2524,7 +2405,7 @@
     <elementParameter field="EXTERNAL" name="MAP" value=""/>
     <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
     <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
-    <elementParameter field="IMAGE" name="PREVIEW" value="_IokbINh1EfGxvYzmuZUAjQ-tMap_5-PREVIEW.bmp"/>
+    <elementParameter field="IMAGE" name="PREVIEW" value="_HPWvYOUAEfGoIaFE-Rr7_g-tMap_5-PREVIEW.bmp"/>
     <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true" show="false"/>
     <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false" show="false"/>
     <elementParameter field="TEXT" name="LEVENSHTEIN" value="0" show="false"/>
@@ -2571,7 +2452,7 @@
     <elementParameter field="EXTERNAL" name="MAP" value=""/>
     <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
     <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
-    <elementParameter field="IMAGE" name="PREVIEW" value="_IokbINh1EfGxvYzmuZUAjQ-tMap_6-PREVIEW.bmp"/>
+    <elementParameter field="IMAGE" name="PREVIEW" value="_HPWvYOUAEfGoIaFE-Rr7_g-tMap_6-PREVIEW.bmp"/>
     <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true" show="false"/>
     <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false" show="false"/>
     <elementParameter field="TEXT" name="LEVENSHTEIN" value="0" show="false"/>
@@ -2781,7 +2662,7 @@
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk11" show="false"/>
   </connection>
   <subjob>
-    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true"/>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true" show="false"/>
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>
     <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="0;93;185"/>
     <elementParameter field="COLOR" name="SUBJOB_COLOR" value="0;93;185"/>
@@ -2832,7 +2713,7 @@
     <elementParameter field="COLOR" name="SUBJOB_COLOR" value="0;93;185"/>
   </subjob>
   <subjob>
-    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true"/>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true" show="false"/>
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPostjob_1" show="false"/>
     <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="0;93;185"/>
     <elementParameter field="COLOR" name="SUBJOB_COLOR" value="0;93;185"/>

@@ -1437,30 +1437,7 @@
       <column comment="" key="false" length="16777216" name="CATEGORIE_CLIENT" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="16777216" usefulColumn="true"/>
       <column comment="" key="false" length="16777216" name="CIRCUIT" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="16777216" usefulColumn="true"/>
       <column comment="" key="false" length="16777216" name="MARCHE" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="16777216" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="TELEX_NO" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="DOCUMENT_SENDING_PROFILE" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="FIN__CHARGE_TERMS_CODE" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="SHIPMENT_METHOD_CODE" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="SHIPPING_AGENT_CODE" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="PLACE_OF_EXPORT" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="CUSTOMER_DISC__GROUP" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
       <column comment="" defaultValue="" key="false" length="-1" name="BLOCKED" nullable="true" pattern="" precision="-1" sourceType="FLOAT" type="id_Double" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="TELEX_ANSWER_BACK" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="HOME_PAGE" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="REMINDER_TERMS_CODE" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" defaultValue="" key="false" length="-1" name="BLOCK_PAYMENT_TOLERANCE" nullable="true" pattern="" precision="-1" sourceType="FLOAT" type="id_Double" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="PREFERRED_BANK_ACCOUNT" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" defaultValue="" key="false" length="-1" name="SHIPPING_ADVICE" nullable="true" pattern="" precision="-1" sourceType="FLOAT" type="id_Double" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="HEURES_DE_LIVRAISON" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="JOURS_DE_LIVRAISON" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="COMMENTAIRE_LIVRAISON" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="-1" name="DATE_REDRESSEMENT" nullable="true" pattern="&quot;yyyy-MM-dd&quot;" precision="-1" sourceType="DATE" type="id_Date" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="MODE_DE_TRANSPORT" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" defaultValue="" key="false" length="-1" name="TYPE_MAGASIN" nullable="true" pattern="" precision="-1" sourceType="FLOAT" type="id_Double" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="TYPE_DE_FACTURE" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" defaultValue="" key="false" length="-1" name="PRINT_AR" nullable="true" pattern="" precision="-1" sourceType="FLOAT" type="id_Double" originalLength="-1" usefulColumn="true"/>
-      <column comment="" defaultValue="" key="false" length="-1" name="TYPE_ENVOI" nullable="true" pattern="" precision="-1" sourceType="FLOAT" type="id_Double" originalLength="-1" usefulColumn="true"/>
-      <column comment="" defaultValue="" key="false" length="-1" name="QUALIFICATION_STATUS" nullable="true" pattern="" precision="-1" sourceType="FLOAT" type="id_Double" originalLength="-1" usefulColumn="true"/>
       <column comment="" defaultValue="" key="false" length="-1" name="OPALEAN_INTEGRATION" nullable="true" pattern="" precision="-1" sourceType="FLOAT" type="id_Double" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="255" name="PAYS" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
       <column comment="" key="false" length="255" name="PAYS_GEOGRAPHIE" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
@@ -1545,30 +1522,7 @@
         <mapperTableEntries name="CATEGORIE_CLIENT" expression="customer_enriched1.CATEGORIE_CLIENT" type="id_String" nullable="true"/>
         <mapperTableEntries name="CIRCUIT" expression="customer_enriched1.CIRCUIT" type="id_String" nullable="true"/>
         <mapperTableEntries name="MARCHE" expression="customer_enriched1.MARCHE" type="id_String" nullable="true"/>
-        <mapperTableEntries name="TELEX_NO" expression="customer_enriched1.TELEX_NO " type="id_String" nullable="true"/>
-        <mapperTableEntries name="DOCUMENT_SENDING_PROFILE" expression="customer_enriched1.DOCUMENT_SENDING_PROFILE " type="id_String" nullable="true"/>
-        <mapperTableEntries name="FIN__CHARGE_TERMS_CODE" expression="customer_enriched1.FIN__CHARGE_TERMS_CODE " type="id_String" nullable="true"/>
-        <mapperTableEntries name="SHIPMENT_METHOD_CODE" expression="customer_enriched1.SHIPMENT_METHOD_CODE " type="id_String" nullable="true"/>
-        <mapperTableEntries name="SHIPPING_AGENT_CODE" expression="customer_enriched1.SHIPPING_AGENT_CODE " type="id_String" nullable="true"/>
-        <mapperTableEntries name="PLACE_OF_EXPORT" expression="customer_enriched1.PLACE_OF_EXPORT " type="id_String" nullable="true"/>
-        <mapperTableEntries name="CUSTOMER_DISC__GROUP" expression="customer_enriched1.CUSTOMER_DISC__GROUP " type="id_String" nullable="true"/>
         <mapperTableEntries name="BLOCKED" expression="customer_enriched1.BLOCKED " type="id_Double" nullable="true"/>
-        <mapperTableEntries name="TELEX_ANSWER_BACK" expression="customer_enriched1.TELEX_ANSWER_BACK " type="id_String" nullable="true"/>
-        <mapperTableEntries name="HOME_PAGE" expression="customer_enriched1.HOME_PAGE " type="id_String" nullable="true"/>
-        <mapperTableEntries name="REMINDER_TERMS_CODE" expression="customer_enriched1.REMINDER_TERMS_CODE " type="id_String" nullable="true"/>
-        <mapperTableEntries name="BLOCK_PAYMENT_TOLERANCE" expression="customer_enriched1.BLOCK_PAYMENT_TOLERANCE " type="id_Double" nullable="true"/>
-        <mapperTableEntries name="PREFERRED_BANK_ACCOUNT" expression="customer_enriched1.PREFERRED_BANK_ACCOUNT " type="id_String" nullable="true"/>
-        <mapperTableEntries name="SHIPPING_ADVICE" expression="customer_enriched1.SHIPPING_ADVICE " type="id_Double" nullable="true"/>
-        <mapperTableEntries name="HEURES_DE_LIVRAISON" expression="customer_enriched1.HEURES_DE_LIVRAISON " type="id_String" nullable="true"/>
-        <mapperTableEntries name="JOURS_DE_LIVRAISON" expression="customer_enriched1.JOURS_DE_LIVRAISON " type="id_String" nullable="true"/>
-        <mapperTableEntries name="COMMENTAIRE_LIVRAISON" expression="customer_enriched1.COMMENTAIRE_LIVRAISON " type="id_String" nullable="true"/>
-        <mapperTableEntries name="DATE_REDRESSEMENT" expression="customer_enriched1.DATE_REDRESSEMENT " type="id_Date" nullable="true"/>
-        <mapperTableEntries name="MODE_DE_TRANSPORT" expression="customer_enriched1.MODE_DE_TRANSPORT " type="id_String" nullable="true"/>
-        <mapperTableEntries name="TYPE_MAGASIN" expression="customer_enriched1.TYPE_MAGASIN " type="id_Double" nullable="true"/>
-        <mapperTableEntries name="TYPE_DE_FACTURE" expression="customer_enriched1.TYPE_DE_FACTURE " type="id_String" nullable="true"/>
-        <mapperTableEntries name="PRINT_AR" expression="customer_enriched1.PRINT_AR " type="id_Double" nullable="true"/>
-        <mapperTableEntries name="TYPE_ENVOI" expression="customer_enriched1.TYPE_ENVOI " type="id_Double" nullable="true"/>
-        <mapperTableEntries name="QUALIFICATION_STATUS" expression="customer_enriched1.QUALIFICATION_STATUS " type="id_Double" nullable="true"/>
         <mapperTableEntries name="OPALEAN_INTEGRATION" expression="customer_enriched1.OPALEAN_INTEGRATION " type="id_Double" nullable="true"/>
         <mapperTableEntries name="PAYS" expression="customer_enriched1.PAYS " type="id_String" nullable="true"/>
         <mapperTableEntries name="PAYS_GEOGRAPHIE" expression="customer_enriched1.PAYS_GEOGRAPHIE " type="id_String" nullable="true"/>
@@ -1875,30 +1829,7 @@
       <column comment="" key="false" length="16777216" name="CATEGORIE_CLIENT" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="16777216" usefulColumn="true"/>
       <column comment="" key="false" length="16777216" name="CIRCUIT" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="16777216" usefulColumn="true"/>
       <column comment="" key="false" length="16777216" name="MARCHE" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="16777216" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="TELEX_NO" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="DOCUMENT_SENDING_PROFILE" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="FIN__CHARGE_TERMS_CODE" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="SHIPMENT_METHOD_CODE" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="SHIPPING_AGENT_CODE" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="PLACE_OF_EXPORT" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="CUSTOMER_DISC__GROUP" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
       <column comment="" defaultValue="" key="false" length="-1" name="BLOCKED" nullable="true" pattern="" precision="-1" sourceType="FLOAT" type="id_Double" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="TELEX_ANSWER_BACK" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="HOME_PAGE" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="REMINDER_TERMS_CODE" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" defaultValue="" key="false" length="-1" name="BLOCK_PAYMENT_TOLERANCE" nullable="true" pattern="" precision="-1" sourceType="FLOAT" type="id_Double" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="PREFERRED_BANK_ACCOUNT" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" defaultValue="" key="false" length="-1" name="SHIPPING_ADVICE" nullable="true" pattern="" precision="-1" sourceType="FLOAT" type="id_Double" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="HEURES_DE_LIVRAISON" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="JOURS_DE_LIVRAISON" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="COMMENTAIRE_LIVRAISON" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" key="false" length="-1" name="DATE_REDRESSEMENT" nullable="true" pattern="&quot;yyyy-MM-dd&quot;" precision="-1" sourceType="DATE" type="id_Date" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="MODE_DE_TRANSPORT" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" defaultValue="" key="false" length="-1" name="TYPE_MAGASIN" nullable="true" pattern="" precision="-1" sourceType="FLOAT" type="id_Double" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="255" name="TYPE_DE_FACTURE" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
-      <column comment="" defaultValue="" key="false" length="-1" name="PRINT_AR" nullable="true" pattern="" precision="-1" sourceType="FLOAT" type="id_Double" originalLength="-1" usefulColumn="true"/>
-      <column comment="" defaultValue="" key="false" length="-1" name="TYPE_ENVOI" nullable="true" pattern="" precision="-1" sourceType="FLOAT" type="id_Double" originalLength="-1" usefulColumn="true"/>
-      <column comment="" defaultValue="" key="false" length="-1" name="QUALIFICATION_STATUS" nullable="true" pattern="" precision="-1" sourceType="FLOAT" type="id_Double" originalLength="-1" usefulColumn="true"/>
       <column comment="" defaultValue="" key="false" length="-1" name="OPALEAN_INTEGRATION" nullable="true" pattern="" precision="-1" sourceType="FLOAT" type="id_Double" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="255" name="PAYS" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
       <column comment="" key="false" length="255" name="PAYS_GEOGRAPHIE" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>

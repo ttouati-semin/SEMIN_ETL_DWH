@@ -1512,77 +1512,8 @@
       <column comment="" key="false" length="16777216" name="MARCHE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="16777216" usefulColumn="true">
         <additionalField key="AVRO_TECHNICAL_KEY" value="MARCHE"/>
       </column>
-      <column comment="" key="false" length="255" name="TELEX_NO" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TELEX_NO"/>
-      </column>
-      <column comment="" key="false" length="255" name="DOCUMENT_SENDING_PROFILE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="DOCUMENT_SENDING_PROFILE"/>
-      </column>
-      <column comment="" key="false" length="255" name="FIN__CHARGE_TERMS_CODE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="FIN__CHARGE_TERMS_CODE"/>
-      </column>
-      <column comment="" key="false" length="255" name="SHIPMENT_METHOD_CODE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="SHIPMENT_METHOD_CODE"/>
-      </column>
-      <column comment="" key="false" length="255" name="SHIPPING_AGENT_CODE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="SHIPPING_AGENT_CODE"/>
-      </column>
-      <column comment="" key="false" length="255" name="PLACE_OF_EXPORT" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="PLACE_OF_EXPORT"/>
-      </column>
-      <column comment="" key="false" length="255" name="CUSTOMER_DISC__GROUP" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="CUSTOMER_DISC__GROUP"/>
-      </column>
       <column comment="" key="false" length="-1" name="BLOCKED" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
         <additionalField key="AVRO_TECHNICAL_KEY" value="BLOCKED"/>
-      </column>
-      <column comment="" key="false" length="255" name="TELEX_ANSWER_BACK" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TELEX_ANSWER_BACK"/>
-      </column>
-      <column comment="" key="false" length="255" name="HOME_PAGE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="HOME_PAGE"/>
-      </column>
-      <column comment="" key="false" length="255" name="REMINDER_TERMS_CODE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="REMINDER_TERMS_CODE"/>
-      </column>
-      <column comment="" key="false" length="-1" name="BLOCK_PAYMENT_TOLERANCE" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="BLOCK_PAYMENT_TOLERANCE"/>
-      </column>
-      <column comment="" key="false" length="255" name="PREFERRED_BANK_ACCOUNT" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="PREFERRED_BANK_ACCOUNT"/>
-      </column>
-      <column comment="" key="false" length="-1" name="SHIPPING_ADVICE" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="SHIPPING_ADVICE"/>
-      </column>
-      <column comment="" key="false" length="255" name="HEURES_DE_LIVRAISON" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="HEURES_DE_LIVRAISON"/>
-      </column>
-      <column comment="" key="false" length="255" name="JOURS_DE_LIVRAISON" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="JOURS_DE_LIVRAISON"/>
-      </column>
-      <column comment="" key="false" length="255" name="COMMENTAIRE_LIVRAISON" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="COMMENTAIRE_LIVRAISON"/>
-      </column>
-      <column comment="" key="false" length="-1" name="DATE_REDRESSEMENT" nullable="true" pattern="&quot;yyyy-MM-dd&quot;" precision="-1" type="id_Date" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="DATE_REDRESSEMENT"/>
-      </column>
-      <column comment="" key="false" length="255" name="MODE_DE_TRANSPORT" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="MODE_DE_TRANSPORT"/>
-      </column>
-      <column comment="" key="false" length="-1" name="TYPE_MAGASIN" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TYPE_MAGASIN"/>
-      </column>
-      <column comment="" key="false" length="255" name="TYPE_DE_FACTURE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TYPE_DE_FACTURE"/>
-      </column>
-      <column comment="" key="false" length="-1" name="PRINT_AR" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="PRINT_AR"/>
-      </column>
-      <column comment="" key="false" length="-1" name="TYPE_ENVOI" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TYPE_ENVOI"/>
-      </column>
-      <column comment="" key="false" length="-1" name="QUALIFICATION_STATUS" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="QUALIFICATION_STATUS"/>
       </column>
       <column comment="" key="false" length="-1" name="OPALEAN_INTEGRATION" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
         <additionalField key="AVRO_TECHNICAL_KEY" value="OPALEAN_INTEGRATION"/>
@@ -1682,30 +1613,7 @@
         <mapperTableEntries name="CATEGORIE_CLIENT" expression="&quot;Marché industriel&quot;" type="id_String" nullable="true"/>
         <mapperTableEntries name="CIRCUIT" expression="&quot;Marché industriel&quot;" type="id_String" nullable="true"/>
         <mapperTableEntries name="MARCHE" expression="&quot;Marché industriel&quot;" type="id_String" nullable="true"/>
-        <mapperTableEntries name="TELEX_NO" type="id_String" nullable="true"/>
-        <mapperTableEntries name="DOCUMENT_SENDING_PROFILE" type="id_String" nullable="true"/>
-        <mapperTableEntries name="FIN__CHARGE_TERMS_CODE" type="id_String" nullable="true"/>
-        <mapperTableEntries name="SHIPMENT_METHOD_CODE" type="id_String" nullable="true"/>
-        <mapperTableEntries name="SHIPPING_AGENT_CODE" type="id_String" nullable="true"/>
-        <mapperTableEntries name="PLACE_OF_EXPORT" type="id_String" nullable="true"/>
-        <mapperTableEntries name="CUSTOMER_DISC__GROUP" type="id_String" nullable="true"/>
         <mapperTableEntries name="BLOCKED" type="id_Double" nullable="true"/>
-        <mapperTableEntries name="TELEX_ANSWER_BACK" type="id_String" nullable="true"/>
-        <mapperTableEntries name="HOME_PAGE" type="id_String" nullable="true"/>
-        <mapperTableEntries name="REMINDER_TERMS_CODE" type="id_String" nullable="true"/>
-        <mapperTableEntries name="BLOCK_PAYMENT_TOLERANCE" type="id_Double" nullable="true"/>
-        <mapperTableEntries name="PREFERRED_BANK_ACCOUNT" type="id_String" nullable="true"/>
-        <mapperTableEntries name="SHIPPING_ADVICE" type="id_Double" nullable="true"/>
-        <mapperTableEntries name="HEURES_DE_LIVRAISON" type="id_String" nullable="true"/>
-        <mapperTableEntries name="JOURS_DE_LIVRAISON" type="id_String" nullable="true"/>
-        <mapperTableEntries name="COMMENTAIRE_LIVRAISON" type="id_String" nullable="true"/>
-        <mapperTableEntries name="DATE_REDRESSEMENT" type="id_Date" nullable="true"/>
-        <mapperTableEntries name="MODE_DE_TRANSPORT" type="id_String" nullable="true"/>
-        <mapperTableEntries name="TYPE_MAGASIN" type="id_Double" nullable="true"/>
-        <mapperTableEntries name="TYPE_DE_FACTURE" type="id_String" nullable="true"/>
-        <mapperTableEntries name="PRINT_AR" type="id_Double" nullable="true"/>
-        <mapperTableEntries name="TYPE_ENVOI" type="id_Double" nullable="true"/>
-        <mapperTableEntries name="QUALIFICATION_STATUS" type="id_Double" nullable="true"/>
         <mapperTableEntries name="OPALEAN_INTEGRATION" type="id_Double" nullable="true"/>
         <mapperTableEntries name="PAYS" expression="customer_filtered.R_BUI_1 " type="id_String" nullable="true"/>
         <mapperTableEntries name="PAYS_GEOGRAPHIE" expression="customer_filtered.CT_PAYS " type="id_String" nullable="true"/>
@@ -2075,77 +1983,8 @@
       <column comment="" key="false" length="16777216" name="MARCHE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="16777216" usefulColumn="true">
         <additionalField key="AVRO_TECHNICAL_KEY" value="MARCHE"/>
       </column>
-      <column comment="" key="false" length="255" name="TELEX_NO" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TELEX_NO"/>
-      </column>
-      <column comment="" key="false" length="255" name="DOCUMENT_SENDING_PROFILE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="DOCUMENT_SENDING_PROFILE"/>
-      </column>
-      <column comment="" key="false" length="255" name="FIN__CHARGE_TERMS_CODE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="FIN__CHARGE_TERMS_CODE"/>
-      </column>
-      <column comment="" key="false" length="255" name="SHIPMENT_METHOD_CODE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="SHIPMENT_METHOD_CODE"/>
-      </column>
-      <column comment="" key="false" length="255" name="SHIPPING_AGENT_CODE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="SHIPPING_AGENT_CODE"/>
-      </column>
-      <column comment="" key="false" length="255" name="PLACE_OF_EXPORT" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="PLACE_OF_EXPORT"/>
-      </column>
-      <column comment="" key="false" length="255" name="CUSTOMER_DISC__GROUP" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="CUSTOMER_DISC__GROUP"/>
-      </column>
       <column comment="" key="false" length="-1" name="BLOCKED" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
         <additionalField key="AVRO_TECHNICAL_KEY" value="BLOCKED"/>
-      </column>
-      <column comment="" key="false" length="255" name="TELEX_ANSWER_BACK" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TELEX_ANSWER_BACK"/>
-      </column>
-      <column comment="" key="false" length="255" name="HOME_PAGE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="HOME_PAGE"/>
-      </column>
-      <column comment="" key="false" length="255" name="REMINDER_TERMS_CODE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="REMINDER_TERMS_CODE"/>
-      </column>
-      <column comment="" key="false" length="-1" name="BLOCK_PAYMENT_TOLERANCE" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="BLOCK_PAYMENT_TOLERANCE"/>
-      </column>
-      <column comment="" key="false" length="255" name="PREFERRED_BANK_ACCOUNT" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="PREFERRED_BANK_ACCOUNT"/>
-      </column>
-      <column comment="" key="false" length="-1" name="SHIPPING_ADVICE" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="SHIPPING_ADVICE"/>
-      </column>
-      <column comment="" key="false" length="255" name="HEURES_DE_LIVRAISON" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="HEURES_DE_LIVRAISON"/>
-      </column>
-      <column comment="" key="false" length="255" name="JOURS_DE_LIVRAISON" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="JOURS_DE_LIVRAISON"/>
-      </column>
-      <column comment="" key="false" length="255" name="COMMENTAIRE_LIVRAISON" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="COMMENTAIRE_LIVRAISON"/>
-      </column>
-      <column comment="" key="false" length="-1" name="DATE_REDRESSEMENT" nullable="true" pattern="&quot;yyyy-MM-dd&quot;" precision="-1" type="id_Date" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="DATE_REDRESSEMENT"/>
-      </column>
-      <column comment="" key="false" length="255" name="MODE_DE_TRANSPORT" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="MODE_DE_TRANSPORT"/>
-      </column>
-      <column comment="" key="false" length="-1" name="TYPE_MAGASIN" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TYPE_MAGASIN"/>
-      </column>
-      <column comment="" key="false" length="255" name="TYPE_DE_FACTURE" nullable="true" pattern="" precision="-1" type="id_String" originalLength="255" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TYPE_DE_FACTURE"/>
-      </column>
-      <column comment="" key="false" length="-1" name="PRINT_AR" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="PRINT_AR"/>
-      </column>
-      <column comment="" key="false" length="-1" name="TYPE_ENVOI" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="TYPE_ENVOI"/>
-      </column>
-      <column comment="" key="false" length="-1" name="QUALIFICATION_STATUS" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
-        <additionalField key="AVRO_TECHNICAL_KEY" value="QUALIFICATION_STATUS"/>
       </column>
       <column comment="" key="false" length="-1" name="OPALEAN_INTEGRATION" nullable="true" pattern="" precision="-1" type="id_Double" originalLength="-1" usefulColumn="true">
         <additionalField key="AVRO_TECHNICAL_KEY" value="OPALEAN_INTEGRATION"/>

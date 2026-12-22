@@ -46,9 +46,6 @@
       "id" : "_J3Ve5cSVEfCYP5oP3Pvz1w",
       "name" : "connection_SnowflakeRawRugCz_role"
     }, {
-      "id" : "_J3Ve5MSVEfCYP5oP3Pvz1w",
-      "name" : "connection_SnowflakeRawRugCz_schemaName"
-    }, {
       "id" : "_J3Ve5sSVEfCYP5oP3Pvz1w",
       "name" : "connection_SnowflakeRawRugCz_UserId"
     }, {
@@ -303,9 +300,6 @@
       "id" : "_eWJwhe-XEfCZB89YpWKlEA",
       "name" : "connection_SnowflakeRawRugCz_role"
     }, {
-      "id" : "_eWJwhO-XEfCZB89YpWKlEA",
-      "name" : "connection_SnowflakeRawRugCz_schemaName"
-    }, {
       "id" : "_eWJwhu-XEfCZB89YpWKlEA",
       "name" : "connection_SnowflakeRawRugCz_UserId"
     }, {
@@ -559,9 +553,6 @@
     }, {
       "id" : "_4mvIVfBbEfCf0tuMnsWqtA",
       "name" : "connection_SnowflakeRawRugCz_role"
-    }, {
-      "id" : "_4mvIVPBbEfCf0tuMnsWqtA",
-      "name" : "connection_SnowflakeRawRugCz_schemaName"
     }, {
       "id" : "_4mvIVvBbEfCf0tuMnsWqtA",
       "name" : "connection_SnowflakeRawRugCz_UserId"
